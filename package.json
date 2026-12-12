@@ -1,8 +1,7 @@
 {
   "name": "nodejs-demo-app",
   "version": "1.0.0",
-  "description": "DevOps CI/CD demo
-  application",
+  "description": "DevOps CI/CD demo application",
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
